@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a dusk fishing game</title>
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #14102e; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center;
+         font-family: Georgia, "Times New Roman", serif; }
+  #stage { position: relative; width: min(100vw, calc(100vh * 16 / 9)); aspect-ratio: 16 / 9; }
+  #game-canvas { display: block; width: 100%; height: 100%; border-radius: 6px;
+                 box-shadow: 0 18px 60px rgba(0, 0, 0, .55); cursor: crosshair; }
+  #hint-bar { position: absolute; left: 0; right: 0; bottom: -1.6em; text-align: center;
+              color: #b9aede; font-size: 14px; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+  <div id="hint-bar">Lantern Tide · hold &amp; release to cast · Space to hook · hold to reel, release on a surge</div>
+</div>
+<script type="module" src="src/game.js"></script>
+</body>
+</html>
